@@ -1,6 +1,6 @@
 # AsciiRacer
 
-AsciiRacer is a C++23 terminal racing game rendered with ANSI escape sequences and Unicode/ASCII artwork. Steer a car through three lanes, avoid incoming traffic and track edges, collect fuel and tyre pickups, and keep the vehicle running long enough to improve the high score.
+AsciiRacer is a old school retro feel terminal racing game made in C++ and rendered with ANSI escape sequences and Unicode/ASCII artwork. Steer a car through lanes, avoid incoming traffic and track edges, collect fuel and tyre pickups, and keep the vehicle running long enough to improve the high score.
 
 ![Gameplay](./assets/gameplay.gif)
 
@@ -18,7 +18,7 @@ AsciiRacer is a C++23 terminal racing game rendered with ANSI escape sequences a
 
 - CMake 4.3 or newer.
 - A C++ compiler with C++23 support.
-- A terminal that supports ANSI escape sequences, true-colour sequences, and the Unicode glyphs used by the artwork.
+- A terminal that supports ANSI escape sequences, true-colour sequences, and the Unicode glyphs used by the artwork. (kitty, Ghostly)
 
 ## Build and run
 
@@ -60,7 +60,7 @@ AsciiRacer is a C++23 terminal racing game rendered with ANSI escape sequences a
     ./build/AsciiRacer
     ```
 
-The game creates `data.dat` in the working directory to store the binary high score. The file is created automatically if it does not exist.
+The game creates `data.dat` in the working directory i.e. build directory to store the binary high score. The file is created automatically if not exists.
 
 ## Controls
 
@@ -101,7 +101,7 @@ src/
 
 ## Architecture
 
-The main loop owns game state and coordinates input, simulation, and output. Rendering functions return strings containing cursor-position and colour escape sequences, while `TerminalControl` isolates platform-specific terminal operations. Car and environment classes manage simulation state independently from the screen layout.
+The main loop owns game state and coordinates input, simulation, and output. Rendering functions return strings containing cursor-position and colour escape sequences, while `TerminalControl` class isolates platform-specific terminal operations. Car and environment classes manage simulation state independently from the screen layout.
 
 ## License
 
