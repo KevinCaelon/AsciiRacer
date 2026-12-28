@@ -11,6 +11,7 @@ cmake-build-debug-mingw-windows
 build\
 out\
 build\Debug
+*build*/
 
 #Debug/Release output
 Debug/
@@ -32,3 +33,8 @@ x86/
 #Others
 *.iml
 *.exe
+
+# Test Directories
+test/*build*/
+
+.idea/
