@@ -22,3 +22,9 @@ add_executable(AsciiRacer src/main.cpp
 if (MSVC)
 add_compile_options(/utf-8)
 endif()
+
+include(CTest)
+
+if (BUILD_TESTING)
+    add_subdirectory(test)
+endif()
